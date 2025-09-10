@@ -1,0 +1,115 @@
+.background {
+    background: linear-gradient(to bottom, #a9e6e0, #47bcc0, #127074);
+    width: 100%;
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    color: aliceblue;
+}
+
+li,
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: aliceblue;
+    font-style: italic;
+}
+
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+li.nav-item a {
+    display: flex;
+    align-items: center;
+    color: white;
+    height: 30px;
+}
+
+.home-background {
+    background-color: #47bcc0;
+    color: white;
+    border-radius: 10px;
+}
+
+a.nav-link:hover {
+    color: #032526;
+}
+
+.center {
+    display: flex;
+    /* 开启 flex 布局 */
+    flex-direction: column;
+    /* 垂直排列 */
+    align-items: center;
+    /* 水平居中 */
+    justify-content: center;
+    /* 垂直居中（如果父容器有固定高度） */
+    text-align: center;
+    /* 文本居中 */
+}
+
+.self-portrait {
+    max-width: 200px;
+    /* 限制图片大小 */
+    margin: 1rem;
+    /* 图片和标题间距 */
+    object-fit: cover;
+    /* 保持图片比例 */
+    border-radius: 50%;
+    /* 圆形头像，可选 */
+    border-width: 5px;
+    border-style: solid;
+    border-color: white;
+}
+
+li {
+    list-style: none;
+    /* 去掉默认的列表样式 */
+    margin: 0.5rem 0;
+    /* 设置列表项的上下间距 */
+    padding: 0;
+    /* 去掉内边距 */
+}
+
+.contact {
+    color: white;
+    text-decoration: none;
+}
+
+.skill-container{
+    display: flex;
+    /* 开启 flex 布局 */
+    flex-direction: column;
+    /* 垂直排列 */
+    align-items: center;
+    /* 水平居中 */
+    justify-content: center;
+    /* 垂直居中（如果父容器有固定高度） */
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    /* 左列固定宽度，右列自适应 */
+    gap: 10px 30px;
+    /* 行间距 10px，列间距 30px */
+    align-items: start;
+    /* 顶部对齐 */
+}
+
+.skill-title {
+    color: aliceblue;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.skill-content ul {
+    margin: 0;
+}
